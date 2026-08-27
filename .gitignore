@@ -1,0 +1,8 @@
+# Regenerated from the two public sources; see README.
+data/
+figures/
+runs/
+__pycache__/
+*.py[cod]
+*.pth
+.DS_Store
